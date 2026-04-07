@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
       - name: backend
-        image: iemafzal/backend:v1
+        image: ramanjaglan/backend:v1
         imagePullPolicy: Always
         ports:
         - containerPort: 5001
